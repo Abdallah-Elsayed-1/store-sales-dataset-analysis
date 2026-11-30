@@ -40,10 +40,10 @@
 
 ---
 
-- **Step 1 — Data Cleaning (Power Query):** Imported the raw dataset, fixed missing postal codes, removed extra spaces and duplicates, and created helper columns like shipping duration and order value tiers.
+- **Step 1 — Data Cleaning (Power Query):** Imported the raw dataset, fixed missing postal codes, removed extra spaces and duplicates, and created helper columns like shipping duration, SLA target days, and SLA status.
 - **Step 2 — Data Modeling (Star Schema):** Split the flat table into *Fact_Sales* and five dimension tables (*Dim_Customer*, *Dim_Product*, *Dim_Geography*, *Dim_Orders*, *Dim_Date*).
 - **Step 3 — DAX Calculations & KPIs:** Built business, time intelligence, and shipping SLA measures inside organized measure folders.
-- **Step 4 — Dashboard Pages & Root-Cause Breakdown:** Designed a dark emerald and orange report across key views (*Home*, *Commercial Performance*, *Logistics & SLA*, *Customer & Product*, *Strategic Insights*, and *Diagnostics*).
+- **Step 4 — Dashboard Pages & Root-Cause Breakdown:** Designed a dark emerald and orange report across key views (*Home*, *Commercial Performance*, *Logistics & SLA*, *Customer & Product*, *Strategic Insights*, and *AI Diagnostics*).
 - **Step 5 — Final Presentation:** Summarized the main findings, prepared recommended actions, and built the presentation deck and demo walkthrough.
 
 <br>
@@ -54,11 +54,11 @@
 
 > [!TIP]
 > ### 01. ABDALLAH ELSAYED
-> ![](https://img.shields.io/badge/Module-Data_Modeling_[Model_View]-062417?style=flat-square&labelColor=04120B)
+> ![](https://img.shields.io/badge/Module-Data_Modeling_&_Dimension_Engineering_[Model_View]-062417?style=flat-square&labelColor=04120B)
 >
-> * **Star Schema Setup:** Designed the Star Schema connecting *Fact_Sales* to *Dim_Customer*, *Dim_Product*, *Dim_Geography*, *Dim_Orders*, and *Dim_Date*.
-> * **Relationships & Keys:** Set up **1:\*** relationships using clean surrogate keys (*Geo_SK*, *Product_SK*) to handle shared ZIP codes and duplicate product IDs.
-> * **Model Organization:** Configured single-direction filters, active/inactive date links (*Order Date* and *Ship Date*), hid key columns, and organized measure folders.
+> * **Star Schema & Dimension Splitting:** Split the flat table into *Fact_Sales* and five deduplicated dimension tables (*Dim_Customer*, *Dim_Product*, *Dim_Geography*, *Dim_Orders*, and custom *Dim_Date* calendar), including customer *First Purchase Date* cohorts via `Table.Group`.
+> * **Relationships & Keys:** Set up **1:\*** single-direction relationships using clean composite keys (*GeoKey*, *ProductKey*) to handle shared ZIP codes and duplicate product IDs.
+> * **Model Organization:** Configured active/inactive date links (*Order Date* and *Ship Date*) for `USERELATIONSHIP` evaluation, hid key columns, and organized measure folders.
 
 <br>
 
@@ -68,7 +68,7 @@
 >
 > * **Power Query Pipelines:** Built repeatable cleaning steps in Power Query to prepare the raw Superstore data for modeling.
 > * **Data Formatting:** Standardized date formats (`Order Date`, `Ship Date`), currency fields (`Sales`), and 5-digit text postal codes (`Postal Code`).
-> * **Fixing Errors & Duplicates:** Filled missing postal codes, cleaned hidden whitespace characters, and removed duplicate rows.
+> * **Fixing Errors & Duplicates:** Filled missing postal codes (`05401`), cleaned hidden whitespace characters, and removed duplicate rows.
 
 <br>
 
@@ -78,7 +78,7 @@
 >
 > * **Data Quality Checks:** Used Power Query Column Profile and Column Quality to check for nulls, errors, and inconsistencies across all columns.
 > * **Pattern & Issue Detection:** Checked value distributions across segments, regions, and categories, spotting shared ZIP codes and product name mismatches.
-> * **New Analytical Columns:** Added calculated columns in Power Query for *Shipping Lead Time (Days)*, delivery status, and *Order Value Tiers*.
+> * **New Analytical Columns:** Added calculated columns in Power Query for *Shipping Days*, *SLA Target Days*, and *SLA Status* (`On-Time` vs. `Late`).
 
 <br>
 
@@ -86,8 +86,8 @@
 > ### 04. MOHAMED ABDELMONEM
 > ![](https://img.shields.io/badge/Module-DAX_Measures_&_SLA_Metrics_[DAX_Engine]-062417?style=flat-square&labelColor=04120B)
 >
-> * **Sales & SLA KPIs:** Wrote core DAX measures for *Gross Revenue*, *Total Orders*, *AOV*, *On-Time Rate %*, *Late Orders*, *Average Delay*, and *Revenue at Risk*.
-> * **Time Intelligence:** Created **YTD**, **YoY%**, and **MoM%** calculations, plus *Revenue by Ship Date* using `USERELATIONSHIP`.
+> * **Sales & SLA KPIs:** Wrote core DAX measures for *Total Sales*, *Total Orders*, *Average Order Value*, *SLA Fulfillment Rate %*, *Late Orders*, *Avg Delay Breach Severity Days*, and *Revenue at Risk*.
+> * **Time Intelligence:** Created **YTD**, **YoY%**, and **MoM%** calculations, plus *Sales by Shipped Date* using `USERELATIONSHIP`.
 > * **Measure Organization & Formatting:** Structured all measures into clean display folders and applied conditional formatting rules to highlight SLA thresholds and performance trends.
 
 <br>
@@ -96,8 +96,8 @@
 > ### 05. MOHAMED AHMED
 > ![](https://img.shields.io/badge/Module-Dashboard_UI/UX_&_Visual_Breakdown_[Report_Canvas]-062417?style=flat-square&labelColor=04120B)
 >
-> * **Dark Emerald & Orange Layout:** Built the multi-page dashboard layout, visual alignment, interactive slicers, and page navigation flow.
-> * **Root-Cause Breakdown Page:** Built a dedicated diagnostics view using Power BI's **Decomposition Tree** to break down delayed revenue by shipping mode, segment, region, and product.
+> * **Dark Emerald & Orange Layout:** Built the multi-page dashboard layout, custom HTML/SVG visual components, interactive slicers, and page navigation flow.
+> * **Root-Cause Breakdown Page:** Built a dedicated **AI Diagnostics** view using Power BI's **Decomposition Tree** to break down delayed revenue by shipping mode, segment, region, and product.
 > * **Tooltips & Drill-Throughs:** Added custom hover tooltips and drill-through pages so users can inspect detailed order and product breakdowns.
 
 <br>
@@ -107,7 +107,7 @@
 > ![](https://img.shields.io/badge/Module-Business_Insights_&_Storytelling_[Presentation]-062417?style=flat-square&labelColor=04120B)
 >
 > * **Data Storytelling:** Turned sales trends, customer repeat behavior, and shipping delay numbers into clear business takeaways.
-> * **Strategic Insights Page:** Wrote the key findings and practical recommendations displayed on the **Strategic Insights** and **Diagnostics** pages.
+> * **Strategic Insights Page:** Wrote the key findings and practical recommendations displayed on the **Strategic Insights** and **AI Diagnostics** pages.
 > * **Presentation & Demo:** Put together the final PowerPoint slides and demo script explaining the dashboard from a business perspective.
 
 ---
@@ -121,3 +121,4 @@
 *Digital Egypt Pioneers Initiative (DEPI)*
 
 </div>
+```[cite: 3, 4, 5]
