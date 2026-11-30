@@ -96,7 +96,7 @@
 > ### 05. MOHAMED AHMED
 > ![](https://img.shields.io/badge/Module-Dashboard_UI/UX_&_Visual_Breakdown_[Report_Canvas]-062417?style=flat-square&labelColor=04120B)
 >
-> * **Dark Emerald & Orange Layout:** Built the multi-page dashboard layout, custom HTML/SVG visual components, interactive slicers, and page navigation flow.
+> * **Dark Emerald & Orange Layout:** Built the multi-page dashboard layout, KPI cards, visual alignment, interactive slicers, and page navigation flow.
 > * **Root-Cause Breakdown Page:** Built a dedicated **AI Diagnostics** view using Power BI's **Decomposition Tree** to break down delayed revenue by shipping mode, segment, region, and product.
 > * **Tooltips & Drill-Throughs:** Added custom hover tooltips and drill-through pages so users can inspect detailed order and product breakdowns.
 
@@ -121,4 +121,3 @@
 *Digital Egypt Pioneers Initiative (DEPI)*
 
 </div>
-```[cite: 3, 4, 5]
