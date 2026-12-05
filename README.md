@@ -24,42 +24,33 @@
 
 <br>
 
+## Project Name
+
+**Store Sales BI Solution**: an interactive Power BI report on the Superstore Sales Dataset, built for the Digital Egypt Pioneers Initiative (DEPI).
+
+<br>
+
+## Project Idea
+
 > [!NOTE]
-> ### ⚡ PROJECT OVERVIEW
 > An interactive Business Intelligence dashboard built in **Microsoft Power BI** for the **Digital Egypt Pioneers Initiative (DEPI)**. Using the **Superstore Sales Dataset**, the report tracks sales performance, customer retention, shipping delays, and revenue at risk—combining clean Power Query ETL steps, a Star Schema data model, DAX measures, and an interactive Decomposition Tree to break down delayed revenue.
 
 <br>
 
-## 🎯 STAKEHOLDERS & KEY METRICS
+## Team Members
 
----
-
-| Who Uses It | What They Care About | Main KPIs Tracked |
+| # | Name | Module |
 | :--- | :--- | :--- |
-| **Management** | Overall sales growth, regional performance, customer loyalty, and strategic action items. | Gross Revenue ($), YoY Growth %, Repeat Loyalty %, Revenue at Risk ($) |
-| **Sales & Product Teams** | Best-selling categories, sub-category demand, and order value tiers. | Sales by Category/Sub-Category, Top Products, Average Order Value (AOV), Order Count |
-| **Operations & Logistics** | On-time delivery rates, shipping mode performance, and delay bottlenecks. | SLA On-Time Rate %, Late vs. On-Time Orders, Average Delay (Days), Shipping Cycle |
+| 01 | **Abdallah Elsayed** | Data Modeling & Dimension Engineering (Model view) |
+| 02 | **Youssef Ehab** | ETL & Data Cleaning (Power Query Editor) |
+| 03 | **Abdallah Mohamed** | Data Profiling & Feature Engineering (Power Query Diagnostics) |
+| 04 | **Mohamed Abdelmonem** | DAX Measures & SLA Metrics (DAX Engine) |
+| 05 | **Mohamed Ahmed** | Dashboard UI/UX & Visual Breakdown (Report Canvas) |
+| 06 | **Mohamed Yasser** | Business Insights & Storytelling (Presentation) |
 
 <br>
 
-## KPIs
-
----
-
-- **Gross Revenue:** $2,261,537
-- **Order Count:** 4,922
-- **Average Order Value:** $459
-- **On-Time vs Late Orders:** 3,324 / 1,598
-- **On-Time Rate:** 67.5%
-- **Revenue at Risk:** $697,956 (30.9% of sales)
-- **Repeat Loyalty:** 81.9%
-- **Shipping Cycle:** 4.0 days
-
-All figures cover 2015–2018. On-time is judged per ship mode against a project target, and 85% is the project's service-level goal.
-
-<br>
-
-## Workflow
+## Work Plan
 
 ---
 
@@ -71,7 +62,7 @@ All figures cover 2015–2018. On-time is judged per ship mode against a project
 
 <br>
 
-## 🧬 TEAM ROLES & DELIVERABLES
+## Roles & Responsibilities
 
 ---
 
@@ -133,15 +124,56 @@ All figures cover 2015–2018. On-time is judged per ship mode against a project
 > * **Strategic Insights Page:** Wrote the key findings and practical recommendations displayed on the **Strategic Insights** and **AI Diagnostics** pages.
 > * **Presentation & Demo:** Put together the final PowerPoint slides and demo script explaining the dashboard from a business perspective.
 
+<br>
+
+## KPIs
+
 ---
+
+- **Gross Revenue:** $2,261,537
+- **Order Count:** 4,922
+- **Average Order Value:** $459
+- **On-Time vs Late Orders:** 3,324 / 1,598
+- **On-Time Rate:** 67.5%
+- **Revenue at Risk:** $697,956 (30.9% of sales)
+- **Repeat Loyalty:** 81.9%
+- **Shipping Cycle:** 4.0 days
+
+All figures cover 2015–2018. On-time is judged per ship mode against a project target, and 85% is the project's service-level goal.
+
+Three audiences use the report, and each one tracks its own indicators:
+
+| Who Uses It | What They Care About | Main KPIs Tracked |
+| :--- | :--- | :--- |
+| **Management** | Overall sales growth, regional performance, customer loyalty, and strategic action items. | Gross Revenue ($), YoY Growth %, Repeat Loyalty %, Revenue at Risk ($) |
+| **Sales & Product Teams** | Best-selling categories, sub-category demand, and order value tiers. | Sales by Category/Sub-Category, Top Products, Average Order Value (AOV), Order Count |
+| **Operations & Logistics** | On-time delivery rates, shipping mode performance, and delay bottlenecks. | SLA On-Time Rate %, Late vs. On-Time Orders, Average Delay (Days), Shipping Cycle |
 
 <br>
 
+## Instructor
+
+---
+
 <div align="right">
 
-**Instructor & Mentor**  
 ### Eng. Mohamed Assem 🎓  
 *Digital Egypt Pioneers Initiative (DEPI)*
 
 </div>
 
+<br>
+
+## Project Files
+
+---
+
+| File | What It Is |
+| :--- | :--- |
+| [SuperStore Final Project .pbix](PowerBI_Dashboard/SuperStore%20Final%20Project%20.pbix) | The Power BI report file |
+| [Superstore Sales Dataset.csv](Raw%20Data/Superstore%20Sales%20Dataset.csv) | The raw dataset used for the analysis |
+| [Store_Sales_SLA_Intelligence_Portal.pptx](Presentation/Store_Sales_SLA_Intelligence_Portal.pptx) | The presentation deck |
+| [Dashboard_Screenshots](Dashboard_Screenshots) | Screenshots of every report page |
+| [Infographic Team 3 .jpeg](Infographic/Infographic%20Team%203%20.jpeg) | The one-page project infographic |
+
+<br>
