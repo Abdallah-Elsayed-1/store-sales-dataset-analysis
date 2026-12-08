@@ -74,6 +74,11 @@
 > * **Relationships & Keys:** Set up **1:\*** single-direction relationships in Model view using clean composite keys (*GeoKey*, *ProductKey*) to handle shared ZIP codes and duplicate product IDs.
 > * **Model Organization:** Configured the active *Order Date* link and the inactive *Ship Date* link in Model view, hid the key columns, and organized the measure folders.
 
+
+<div align="center">
+  <img src="Dashboard_Screenshots/Star_Schema_Model.png" alt="Star schema in Model view" width="60%" />
+</div>
+
 <br>
 
 > [!TIP]
@@ -83,6 +88,11 @@
 > * **Power Query Pipelines:** Built repeatable cleaning steps in Power Query to prepare the raw Superstore data for modeling.
 > * **Data Formatting:** Standardized date formats (`Order Date`, `Ship Date`), currency fields (`Sales`), and 5-digit text postal codes (`Postal Code`).
 > * **Fixing Missing Values & Types:** Filled null and empty postal codes with `05401` using Replace Values, kept them as five-digit text, cleaned hidden whitespace with Trim, and changed the type of every column.
+
+
+<div align="center">
+  <img src="Dashboard_Screenshots/Power_Query_ETL.png" alt="Power Query Editor cleaning steps" width="90%" />
+</div>
 
 <br>
 
@@ -94,6 +104,11 @@
 > * **Pattern & Issue Detection:** Checked value distributions across segments, regions, and categories, spotting shared ZIP codes and product name mismatches.
 > * **New Analytical Columns:** Added custom columns for *Shipping Days*, *SLA Target Days*, and *SLA Status* (`On-Time` vs. `Late`).
 
+
+<div align="center">
+  <img src="Dashboard_Screenshots/SLA.png" alt="Power Query Editor, SLA columns" width="90%" />
+</div>
+
 <br>
 
 > [!TIP]
@@ -103,6 +118,11 @@
 > * **Sales & SLA KPIs:** Wrote core DAX measures for *Total Sales*, *Total Orders*, *Average Order Value*, *SLA Fulfillment Rate %*, *Late Orders*, *Avg Delay Breach Severity Days*, and *Revenue at Risk*.
 > * **Time Intelligence:** Created **YTD** and **YoY%** calculations, plus *Sales by Shipped Date*.
 > * **Measure Organization & Formatting:** Structured all measures into clean display folders and applied conditional formatting rules to highlight SLA thresholds and performance trends.
+
+
+<div align="center">
+  <img src="Dashboard_Screenshots/DAX_Measures.png" alt="DAX measures list" width="45%" />
+</div>
 
 <br>
 
@@ -114,6 +134,11 @@
 > * **Root-Cause Breakdown Page:** Built a dedicated **AI Diagnostics** view using Power BI's **Decomposition Tree** to break down delayed revenue by shipping mode, segment, region, and product.
 > * **Tooltips & Drill-Throughs:** Added custom hover tooltips and drill-through pages so users can inspect detailed order and product breakdowns.
 
+
+<div align="center">
+  <img src="Dashboard_Screenshots/Commercial_Performance.png" alt="Commercial Sales & Revenue Intelligence page" width="88%" />
+</div>
+
 <br>
 
 > [!TIP]
@@ -123,6 +148,11 @@
 > * **Data Storytelling:** Turned sales trends, customer repeat behavior, and shipping delay numbers into clear business takeaways.
 > * **Strategic Insights Page:** Wrote the key findings and practical recommendations displayed on the **Strategic Insights** and **AI Diagnostics** pages.
 > * **Presentation & Demo:** Put together the final PowerPoint slides and demo script explaining the dashboard from a business perspective.
+
+
+<div align="center">
+  <img src="Dashboard_Screenshots/Strategic_Insights.png" alt="Strategic Insights & Actions page" width="88%" />
+</div>
 
 <br>
 
